@@ -319,28 +319,28 @@
           "id": "renameByRegex",
           "options": {
             "regex": "0",
-            "renamePattern": "default"
+            "renamePattern": "emergency"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "1",
-            "renamePattern": "debug"
+            "renamePattern": "alert"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "2",
-            "renamePattern": "informational"
+            "renamePattern": "critical"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "3",
-            "renamePattern": "notice"
+            "renamePattern": "error"
           }
         },
         {
@@ -354,28 +354,21 @@
           "id": "renameByRegex",
           "options": {
             "regex": "5",
-            "renamePattern": "error"
+            "renamePattern": "notice"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "6",
-            "renamePattern": "critical"
+            "renamePattern": "informational"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "7",
-            "renamePattern": "alert"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "8",
-            "renamePattern": "emergency"
+            "renamePattern": "debug"
           }
         }
       ],
@@ -442,7 +435,68 @@
           },
           "unit": "none"
         },
-        "overrides": []
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "error"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "semi-dark-red",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "critical"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "dark-orange",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "notice"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "semi-dark-blue",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "warning"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "orange",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          }
+        ]
       },
       "gridPos": {
         "h": 14,
@@ -494,28 +548,28 @@
           "id": "renameByRegex",
           "options": {
             "regex": "0",
-            "renamePattern": "default"
+            "renamePattern": "emergency"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "1",
-            "renamePattern": "debug"
+            "renamePattern": "alert"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "2",
-            "renamePattern": "informational"
+            "renamePattern": "critical"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "3",
-            "renamePattern": "notice"
+            "renamePattern": "error"
           }
         },
         {
@@ -529,28 +583,21 @@
           "id": "renameByRegex",
           "options": {
             "regex": "5",
-            "renamePattern": "error"
+            "renamePattern": "notice"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "6",
-            "renamePattern": "critical"
+            "renamePattern": "informational"
           }
         },
         {
           "id": "renameByRegex",
           "options": {
             "regex": "7",
-            "renamePattern": "alert"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "8",
-            "renamePattern": "emergency"
+            "renamePattern": "debug"
           }
         }
       ],
@@ -663,71 +710,6 @@
         }
       ],
       "title": "by Source over time",
-      "transformations": [
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "0",
-            "renamePattern": "default"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "1",
-            "renamePattern": "debug"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "2",
-            "renamePattern": "informational"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "3",
-            "renamePattern": "notice"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "4",
-            "renamePattern": "warning"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "5",
-            "renamePattern": "error"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "6",
-            "renamePattern": "critical"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "7",
-            "renamePattern": "alert"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "8",
-            "renamePattern": "emergency"
-          }
-        }
-      ],
       "type": "timeseries"
     },
     {
@@ -838,71 +820,6 @@
         }
       ],
       "title": "by Rule over time",
-      "transformations": [
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "0",
-            "renamePattern": "default"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "1",
-            "renamePattern": "debug"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "2",
-            "renamePattern": "informational"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "3",
-            "renamePattern": "notice"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "4",
-            "renamePattern": "warning"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "5",
-            "renamePattern": "error"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "6",
-            "renamePattern": "critical"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "7",
-            "renamePattern": "alert"
-          }
-        },
-        {
-          "id": "renameByRegex",
-          "options": {
-            "regex": "8",
-            "renamePattern": "emergency"
-          }
-        }
-      ],
       "type": "timeseries"
     },
     {
